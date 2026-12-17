@@ -5,7 +5,7 @@ Anthouard Studio retouche les photos des biens : tout se passe sur l'ordinateur,
 Il existe deux applications :
 
 - **Anthouard Studio**, pour les agents : les lots, la retouche, la livraison. Elle s'active avec un code donné par un administrateur, et ne montre ni la clé OpenAI, ni les réglages de retouche.
-- **Anthouard Studio Admin**, pour les administrateurs : en plus, tous les réglages, la page Coûts, les codes d'activation des agents, et bientôt le montage vidéo.
+- **Anthouard Studio Admin**, pour les administrateurs : en plus, tous les réglages, la page Coûts, les codes d'activation des agents, et le montage vidéo (avec un abonnement Claude ou ChatGPT : voir le guide [« Le montage vidéo »](guide-montage-video.md)).
 
 Ce sont deux applications séparées : elles peuvent être installées sur le même ordinateur, chacune avec ses lots et ses réglages.
 
